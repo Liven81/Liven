@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mijn apps</title>
+<meta name="theme-color" content="#14532d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Mijn apps">
+<link rel="apple-touch-icon" href="icon-192.png?v=1">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<div id="update-banner" class="update-banner" hidden>
+  <span>Nieuwe versie beschikbaar</span>
+  <button type="button" id="update-btn">Vernieuw nu</button>
+  <button type="button" id="update-close" aria-label="Sluiten">✕</button>
+</div>
+<main>
+  <h1>Mijn apps</h1>
+
+  <div class="sectie-label">Van mij</div>
+  <div class="kaarten">
+    <a class="kaart" href="/toepen/">
+      <span class="symbool">🃏</span>
+      <span class="naam">Kaartspelen</span>
+      <span class="sub">Toepen · Kingen · Youssef</span>
+      <span class="versie" data-versie="/toepen/versie.json"></span>
+    </a>
+    <a class="kaart" href="/RestaurantLog/">
+      <span class="symbool">🍽️</span>
+      <span class="naam">HoReCaLog</span>
+      <span class="sub">Restaurants &amp; bezoeken</span>
+      <span class="versie" data-versie="/RestaurantLog/versie.json"></span>
+    </a>
+  </div>
+
+  <div class="sectie-label">Gezin &amp; anderen</div>
+  <div class="kaarten">
+    <a class="kaart" href="/vocabulaire/">
+      <span class="symbool">📚</span>
+      <span class="naam">Woordenschat</span>
+      <span class="sub">Frans &amp; Engels voor Mats</span>
+      <span class="versie" data-versie="/vocabulaire/versie.json"></span>
+    </a>
+    <a class="kaart" href="/lol-a-boules/">
+      <span class="symbool">🏆</span>
+      <span class="naam">LOL CUP</span>
+      <span class="sub">Petanque stratencompetitie</span>
+      <span class="versie" data-versie="/lol-a-boules/versie.json"></span>
+    </a>
+  </div>
+
+  <div class="sectie-label">Beheer</div>
+  <div class="beheer">
+    <a href="https://github.com/Liven81?tab=repositories">GitHub-repo's</a>
+    <a href="https://supabase.com/dashboard">Supabase</a>
+  </div>
+</main>
+<footer id="versie"></footer>
+<script src="app.js?v=1"></script>
+</body>
+</html>
