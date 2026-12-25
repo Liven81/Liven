@@ -1,0 +1,41 @@
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #f3f6f3; color: #1a1a1a; min-height: 100dvh;
+  display: flex; flex-direction: column;
+}
+main { flex: 1; width: 100%; max-width: 720px; margin: 0 auto; padding: 20px 16px; }
+footer { text-align: center; color: #8a948a; font-size: 13px; padding: 10px; }
+h1 { font-size: 34px; margin: 4px 2px 18px; color: #14532d; }
+.update-banner {
+  display: flex; gap: 12px; align-items: center; justify-content: center;
+  background: #f59e0b; color: #1a1a1a; padding: 10px 16px; font-weight: 600;
+}
+.update-banner[hidden] { display: none; }
+.update-banner button { background: rgba(255,255,255,.85); border: none; border-radius: 8px; padding: 6px 14px; font-weight: 700; font: inherit; cursor: pointer; }
+.update-banner #update-close { background: none; padding: 6px; }
+.sectie-label {
+  font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
+  color: #5b6b5b; margin: 22px 2px 10px;
+}
+.kaarten { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.kaart {
+  display: flex; flex-direction: column; gap: 3px;
+  background: #fff; border: 2px solid #dde7dd; border-radius: 20px;
+  padding: 20px; text-decoration: none; color: #1a1a1a;
+  box-shadow: 0 1px 4px rgba(0,0,0,.06);
+}
+.kaart:active { background: #eef4ee; border-color: #14532d; }
+.symbool { font-size: 38px; line-height: 1.15; }
+.naam { font-size: 22px; font-weight: 800; }
+.sub { font-size: 15px; color: #5b6b5b; }
+.versie { font-size: 13px; font-weight: 700; color: #16a34a; min-height: 16px; margin-top: 4px; }
+.beheer { display: flex; gap: 12px; flex-wrap: wrap; }
+.beheer a {
+  background: #e7efe7; color: #14532d; font-weight: 700; text-decoration: none;
+  border-radius: 12px; padding: 12px 18px;
+}
+@media (max-width: 480px) {
+  .kaarten { grid-template-columns: 1fr; }
+}
