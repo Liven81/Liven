@@ -1,5 +1,5 @@
 "use strict";
-const APP_VERSIE = "1.10";
+const APP_VERSIE = "1.11";
 
 function versieNieuwER(a, b) {
   const pa = String(a).replace(/^v/, "").split(".").map(Number);
@@ -46,8 +46,7 @@ async function toonCredits() {
     const fmt = (iso) => new Date(iso).toLocaleString("nl-BE",
       { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
     document.getElementById("credits-tekst").textContent =
-      "Muse credits: " + pct + "% · reset " + fmt(data.reset) +
-      " · bijgewerkt " + fmt(data.bijgewerkt);
+      "Muse credits: " + pct + "% · reset " + fmt(data.reset);
   } catch (e) { /* geen credits bekend */ }
 }
 
