@@ -1,5 +1,5 @@
 "use strict";
-const APP_VERSIE = "1.6";
+const APP_VERSIE = "1.7";
 
 function versieNieuwER(a, b) {
   const pa = String(a).replace(/^v/, "").split(".").map(Number);
@@ -43,13 +43,10 @@ async function toonCredits() {
     if (!antwoord.ok) return;
     const data = await antwoord.json();
     const pct = Math.max(0, Math.min(100, Number(data.gebruikt) || 0));
-    const vulling = document.getElementById("credits-vulling");
-    vulling.style.width = pct + "%";
-    vulling.className = "credits-vulling" + (pct >= 90 ? " hoog" : pct >= 70 ? " midden" : "");
     const fmt = (iso) => new Date(iso).toLocaleString("nl-BE",
       { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
     document.getElementById("credits-tekst").textContent =
-      pct + "% gebruikt · reset " + fmt(data.reset) + " · bijgewerkt " + fmt(data.bijgewerkt);
+      "Muse credits: " + pct + "% · reset " + fmt(data.reset);
   } catch (e) { /* geen credits bekend */ }
 }
 
