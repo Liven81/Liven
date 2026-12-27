@@ -47,3 +47,10 @@ h1 { font-size: 34px; margin: 4px 2px 18px; color: #14532d; }
 .credits-vulling { display: block; height: 100%; width: 0; background: #16a34a; border-radius: 5px; }
 .credits-vulling.midden { background: #d97706; }
 .credits-vulling.hoog { background: #dc2626; }
+.credits-regel {
+  display: flex; align-items: center; gap: 8px;
+  margin-top: 28px; font-size: 13px; color: #7a8a7a;
+}
+.credits-regel .credits-balk {
+  flex: 0 0 90px; height: 5px; margin: 0; background: #e3ebe3;
+}
