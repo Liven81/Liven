@@ -1,5 +1,5 @@
 "use strict";
-const APP_VERSIE = "1.9";
+const APP_VERSIE = "1.10";
 
 function versieNieuwER(a, b) {
   const pa = String(a).replace(/^v/, "").split(".").map(Number);
@@ -51,12 +51,6 @@ async function toonCredits() {
   } catch (e) { /* geen credits bekend */ }
 }
 
-document.getElementById("credits-refresh").addEventListener("click", async (e) => {
-  const knop = e.currentTarget;
-  knop.classList.add("draait");
-  await toonCredits();
-  setTimeout(() => knop.classList.remove("draait"), 600);
-});
 controleerVersie();
 toonAppVersies();
 toonCredits();
