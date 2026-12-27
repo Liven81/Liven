@@ -58,3 +58,9 @@ h1 { font-size: 34px; margin: 4px 2px 18px; color: #14532d; }
   background: #e7efe7; color: #14532d; font-weight: 700;
   border-radius: 12px; padding: 12px 18px;
 }
+.beheer .credits-refresh {
+  background: #e7efe7; color: #14532d; font-weight: 700; font-size: 18px;
+  border: none; border-radius: 12px; padding: 10px 14px; cursor: pointer; font: inherit;
+}
+.beheer .credits-refresh.draait { animation: credits-draai .6s linear; }
+@keyframes credits-draai { to { transform: rotate(360deg); } }
