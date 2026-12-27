@@ -1,5 +1,5 @@
 "use strict";
-const APP_VERSIE = "1.4";
+const APP_VERSIE = "1.5";
 
 function versieNieuwER(a, b) {
   const pa = String(a).replace(/^v/, "").split(".").map(Number);
@@ -37,10 +37,27 @@ document.getElementById("update-btn").addEventListener("click", () => location.r
 document.getElementById("update-close").addEventListener("click", () => {
   document.getElementById("update-banner").hidden = true;
 });
+async function toonCredits() {
+  try {
+    const antwoord = await fetch("credits.json?cb=" + Date.now(), { cache: "no-store" });
+    if (!antwoord.ok) return;
+    const data = await antwoord.json();
+    const pct = Math.max(0, Math.min(100, Number(data.gebruikt) || 0));
+    const vulling = document.getElementById("credits-vulling");
+    vulling.style.width = pct + "%";
+    vulling.className = "credits-vulling" + (pct >= 90 ? " hoog" : pct >= 70 ? " midden" : "");
+    const fmt = (iso) => new Date(iso).toLocaleString("nl-BE",
+      { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+    document.getElementById("credits-tekst").textContent =
+      pct + "% gebruikt · reset " + fmt(data.reset) + " · bijgewerkt " + fmt(data.bijgewerkt);
+  } catch (e) { /* geen credits bekend */ }
+}
+
 controleerVersie();
 toonAppVersies();
+toonCredits();
 document.addEventListener("visibilitychange", () => {
-  if (document.visibilityState === "visible") { controleerVersie(); toonAppVersies(); }
+  if (document.visibilityState === "visible") { controleerVersie(); toonAppVersies(); toonCredits(); }
 });
 if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
   navigator.serviceWorker.register("sw.js").catch(() => {});
