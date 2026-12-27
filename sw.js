@@ -1,5 +1,5 @@
-const CACHE = "hub-v1.7";
-const BESTANDEN = ["./", "index.html", "style.css?v=8", "app.js?v=8", "manifest.json", "icon-192.png?v=1", "icon-512.png?v=1"];
+const CACHE = "hub-v1.8";
+const BESTANDEN = ["./", "index.html", "style.css?v=9", "app.js?v=9", "manifest.json", "icon-192.png?v=1", "icon-512.png?v=1"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(BESTANDEN)).then(() => self.skipWaiting()));
 });
