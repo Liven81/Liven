@@ -39,3 +39,11 @@ h1 { font-size: 34px; margin: 4px 2px 18px; color: #14532d; }
 @media (max-width: 480px) {
   .kaarten { grid-template-columns: 1fr; }
 }
+.credits-kaart { cursor: default; }
+.credits-balk {
+  display: block; height: 10px; border-radius: 5px; background: #e3ebe3;
+  overflow: hidden; margin: 6px 0 2px;
+}
+.credits-vulling { display: block; height: 100%; width: 0; background: #16a34a; border-radius: 5px; }
+.credits-vulling.midden { background: #d97706; }
+.credits-vulling.hoog { background: #dc2626; }
