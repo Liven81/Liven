@@ -1,5 +1,5 @@
 "use strict";
-const APP_VERSIE = "1.2";
+const APP_VERSIE = "1.3";
 
 function versieNieuwER(a, b) {
   const pa = String(a).replace(/^v/, "").split(".").map(Number);
