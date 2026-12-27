@@ -21,11 +21,15 @@ h1 { font-size: 34px; margin: 4px 2px 18px; color: #14532d; }
 }
 .kaarten { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .kaart {
-  display: flex; flex-direction: column; gap: 3px;
+  display: grid; grid-template-columns: auto 1fr; column-gap: 12px; row-gap: 3px;
+  align-items: center;
   background: #fff; border: 2px solid #dde7dd; border-radius: 20px;
-  padding: 20px; text-decoration: none; color: #1a1a1a;
+  padding: 18px 20px; text-decoration: none; color: #1a1a1a;
   box-shadow: 0 1px 4px rgba(0,0,0,.06);
 }
+.kaart .symbool { grid-column: 1; }
+.kaart .naam { grid-column: 2; }
+.kaart .sub, .kaart .versie, .kaart .batterij-grafiek { grid-column: 1 / -1; }
 .kaart:active { background: #eef4ee; border-color: #14532d; }
 .symbool { font-size: 38px; line-height: 1.15; }
 .naam { font-size: 22px; font-weight: 800; }
