@@ -10,7 +10,7 @@
 <meta name="apple-mobile-web-app-title" content="Mijn apps">
 <link rel="apple-touch-icon" href="icon-192.png?v=1">
 <link rel="manifest" href="manifest.json">
-<link rel="stylesheet" href="style.css?v=12">
+<link rel="stylesheet" href="style.css?v=13">
 </head>
 <body>
 <div id="update-banner" class="update-banner" hidden>
@@ -46,6 +46,12 @@
       <span class="sub">Sets &amp; verkocht</span>
       <span class="versie" data-versie="/lego/versie.json"></span>
     </a>
+    <div class="kaart batterij-kaart">
+      <span class="symbool">🔋</span>
+      <span class="naam">Thuisbatterij <span class="batterij-soc" id="batterij-soc"></span></span>
+      <svg class="batterij-grafiek" id="batterij-grafiek" viewBox="0 0 300 80" preserveAspectRatio="none" aria-label="Grafiek batterijstand laatste 24 uur"></svg>
+      <span class="sub" id="batterij-tekst">Laden…</span>
+    </div>
   </div>
 
   <div class="sectie-label">Gezin &amp; anderen</div>
@@ -71,6 +77,6 @@
   </div>
 </main>
 <footer id="versie"></footer>
-<script src="app.js?v=12"></script>
+<script src="app.js?v=13"></script>
 </body>
 </html>
