@@ -77,3 +77,4 @@ h1 { font-size: 34px; margin: 4px 2px 18px; color: #14532d; }
 .batterij-soc { color: #14532d; }
 .batterij-grafiek { width: 100%; height: 64px; display: block; margin: 4px 0 2px; }
 .batterij-soc { font-size: 26px; font-weight: 800; }
+.bose-logo { height: 26px; width: auto; display: block; }
